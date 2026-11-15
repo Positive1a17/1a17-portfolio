@@ -340,6 +340,71 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
   </div>
 </section>
 
+<!-- ============ PROLOG FILM ============ -->
+<section id="prolog">
+  <div class="sec-head">
+    <div class="hud" style="color:var(--amber)">ИИ-фильм · 16:9 и 9:16 · 1:46 · без слов</div>
+    <h2>«Станция мыслей 1A17 | Пролог» — первый выпуск комикса в кино</h2>
+    <p><span class="plate">Капитан просыпается в кокпите, приходит сигнал тревоги, корабль затягивает в чёрную дыру. Выход в открытый космос, спасение через шлюз и тихий финал на Станции. Всё понятно без слов, только музыка.</span></p>
+  </div>
+  <div class="film">
+    <div>
+      <video controls preload="none" playsinline poster="assets/prolog/poster.jpg">
+        <source src="assets/prolog/prolog-16x9-720p.mp4" type="video/mp4">
+      </video>
+      <div class="film-strip">
+        <figure><img src="assets/prolog/still-20.jpg" alt="Корабль 1A17 в открытом космосе" loading="lazy"><span class="n">0:20 корабль</span></figure>
+        <figure><img src="assets/prolog/still-32.jpg" alt="Красная тревога в кокпите, рядом робот Snake" loading="lazy"><span class="n">0:32 тревога</span></figure>
+        <figure><img src="assets/prolog/still-40.jpg" alt="Корабль разрушается у чёрной дыры" loading="lazy"><span class="n">0:40 чёрная дыра</span></figure>
+        <figure><img src="assets/prolog/still-65.jpg" alt="Капитан в скафандре у шлюза корабля" loading="lazy"><span class="n">1:05 шлюз</span></figure>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="meta hud" style="color:var(--amber)">1920×1080 · 24 к/с · 39 планов · рилс 1080×1920</div>
+      <ul>
+        <li><b style="color:var(--cream)">Сценарий из комикса.</b> Раскадровка по 16 страницам первого выпуска «Станции мыслей». Правило: всё понятно без реплик, на экранах только иконки.</li>
+        <li><b style="color:var(--cream)">Ключевые кадры.</b> 40 кадров в ChatGPT (GPT Image) по листам героев. Кольцо капитана всегда на левой руке, у робота Snake канонический корпус из комикса.</li>
+        <li><b style="color:var(--cream)">Видео.</b> Основная часть оживлена локально в MiniMax H3 (WanGP) и увеличена в SeedVR2. Конвейер сам перезапускается и работает ночью. Сложные планы (рука с кольцом, выход в космос, шлюз) переделаны в Seedance 2.5 с референсами героя.</li>
+        <li><b style="color:var(--cream)">Монтаж кодом.</b> Python и ffmpeg: склейки по сетке трека 109 BPM ровно по кадрам, плавные наезды на статичных планах, цветокоррекция. Титры «DIRECTED BY 1A17» печатаются по букве.</li>
+        <li><b style="color:var(--cream)">Музыка и проверка.</b> Саундтрек сделан в Suno, удары трека совпадают с поворотами сюжета. Каждый план проверен на брак (лишние детали, кольцо, свет), черновики прошли три круга ИИ-критика.</li>
+      </ul>
+      <p class="dim" style="font-size:14px">В плеере сжатая копия 720p. Полная версия на YouTube: <a href="https://www.youtube.com/watch?v=b2mfa1pwEi0" style="color:var(--neon)">youtu.be/b2mfa1pwEi0</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVE TRAILER ============ -->
+<section id="live-trailer">
+  <div class="sec-head">
+    <div class="hud" style="color:var(--amber)">Моушн-дизайн · трейлер канала · 16:9 и 9:16 · 0:35</div>
+    <h2>Трейлер 1A17 LIVE — витрина оформления стрима для OBS</h2>
+    <p><span class="plate">Рекламный ролик моего оформления для стримов «Станция мыслей». Показаны все пять сцен: перед стримом с отсчётом, эфир с алертами, чат, перерыв и конец стрима, плюс анимированный переход-шлюз. В конце QR-коды на заказ.</span></p>
+  </div>
+  <div class="film">
+    <div>
+      <video controls preload="none" playsinline poster="assets/live-trailer/poster.jpg">
+        <source src="assets/live-trailer/live-trailer-720p.mp4" type="video/mp4">
+      </video>
+      <div class="film-strip">
+        <figure><img src="assets/live-trailer/still-13_8.jpg" alt="Сцена «Перед стримом» с отсчётом и QR-кодом" loading="lazy"><span class="n">0:13 перед стримом</span></figure>
+        <figure><img src="assets/live-trailer/still-16_2.jpg" alt="Сцена эфира с алертом «Топливо получено!»" loading="lazy"><span class="n">0:16 алерты</span></figure>
+        <figure><img src="assets/live-trailer/still-21_8.jpg" alt="Анимированный переход-шлюз со сцены перерыва" loading="lazy"><span class="n">0:21 переход</span></figure>
+        <figure><img src="assets/live-trailer/still-23_5.jpg" alt="Сцена «Конец стрима»" loading="lazy"><span class="n">0:23 конец стрима</span></figure>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="meta hud" style="color:var(--amber)">1920×1080 · 30 к/с · −14 LUFS · трейлер канала YouTube + Reels</div>
+      <ul>
+        <li><b style="color:var(--cream)">Само оформление.</b> Пять сцен OBS сделаны мной на HTML, CSS и JS: живой отсчёт, алерты доната, чат, таймер перерыва, анимированный робот Snake, переход-шлюз. Фон взят из моего же фильма «Пролог».</li>
+        <li><b style="color:var(--cream)">Анимация кодом.</b> Ролик собран в Higgsfield KATANA: HTML-страница с таймлайном рендерится по кадрам. Кинетическая типографика, «хлёсткие» переходы между сценами, сцены во весь кадр, чтобы оформление было хорошо видно.</li>
+        <li><b style="color:var(--cream)">Звук.</b> Эпичный трейлерный трек (Pixabay, без Content ID), смонтирован так, что удары совпадают с логотипом, переходом и финалом. Реальные CC0-эффекты и родной звук перехода. Сведение в Python и ffmpeg до −14 LUFS, проверка на слух через earshot.</li>
+        <li><b style="color:var(--cream)">Итерации и выпуск.</b> 7 версий по правкам и 3 круга ИИ-критика. Превью для YouTube, вертикальная версия 9:16 для Instagram Reels, описание со ссылками.</li>
+      </ul>
+      <p class="dim" style="font-size:14px">В плеере сжатая копия 720p. На YouTube: <a href="https://youtu.be/wmiRTjxyhGE" style="color:var(--neon)">youtu.be/wmiRTjxyhGE</a> · Reels: <a href="https://www.instagram.com/1a17_station/reel/DfwiqWQxAgP/" style="color:var(--neon)">Instagram</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ COMIC ============ -->
 <section id="comic">
   <div class="sec-head">
@@ -610,7 +675,9 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
   "finished_videos": "30+ (9:16 и 16:9)",
   "new_series": "Что если… ты полицейский в зомби-апокалипсис — 5 частей 9:16, анимация кодом",
   "science_film": "Snake ищет выход из чёрной дыры — 5:54, 16:9, расчёт + WebGL + риг персонажа",
-  "best_result": "198 000 просмотров, ×30 к среднему по каналу",
+  "ai_film_prolog": "Станция мыслей 1A17 | Пролог — 1:46, без слов, GPT Image + MiniMax H3 + SeedVR2 + Seedance 2.5, музыка Suno, https://www.youtube.com/watch?v=b2mfa1pwEi0",
+  "motion_trailer": "Трейлер 1A17 LIVE — 0:35, оформление стрима OBS (HTML/JS), Higgsfield KATANA, Pixabay + CC0, https://youtu.be/wmiRTjxyhGE",
+  "best_result":"198 000 просмотров, ×30 к среднему по каналу",
   "higgsfield_budget_case": {
     "credits": 1000,
     "days": 3,
