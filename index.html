@@ -340,12 +340,12 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
   </div>
 </section>
 
-<!-- ============ DREAMINA FILMS ============ -->
-<section id="dreamina">
+<!-- ============ DREAMINA: FIRST IMPRESSIONS LIE ============ -->
+<section id="first-impressions">
   <div class="sec-head">
-    <div class="hud" style="color:var(--amber)">ИИ-ролики · Dreamina · Seedance 2.5 · декабрь 2026</div>
-    <h2>Три короткометражки в Dreamina: драма, погоня, экшен</h2>
-    <p><span class="plate">Три сюжета по 30–60 секунд в трёх разных рисовках с одними и теми же героями. Каждый ролик собран по раскадровке «план в план», герои узнаются в каждом кадре.</span></p>
+    <div class="hud" style="color:var(--amber)">ИИ-короткометражка · Dreamina · 16:9 и 9:16 · 0:34 · без слов</div>
+    <h2>«First Impressions Lie» — первое впечатление обманчиво</h2>
+    <p><span class="plate">Девушка в переулке боится мрачного парня в косухе и проходит мимо. Опасным оказывается опрятный прохожий, а «страшный» незнакомец за неё заступается. Вся история понятна без единой реплики.</span></p>
   </div>
   <div class="film">
     <div>
@@ -360,38 +360,80 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
       </div>
     </div>
     <div class="stack">
-      <div class="meta hud" style="color:var(--amber)">«First Impressions Lie» · 0:34 · 16:9 и 9:16</div>
+      <div class="meta hud" style="color:var(--amber)">Seedance 2.5 · длинные дубли · рилс 9:16</div>
       <ul>
-        <li><b style="color:var(--cream)">Сюжет.</b> Девушка боится грубого на вид парня в косухе, а опасным оказывается опрятный прохожий. Всё понятно без слов.</li>
-        <li><b style="color:var(--cream)">Длинные дубли.</b> Ключевые кадры в Seedream и GPT Image, видео в Seedance 2.5 дублями по 10–15 секунд от первого кадра к последнему. Следующий дубль начинается с последнего кадра предыдущего, поэтому люди и переулок не «прыгают».</li>
-        <li><b style="color:var(--cream)">Переходы.</b> Смена плана только через предмет во весь кадр: волосы, сумку, куртку. Голых склеек нет.</li>
-        <li><b style="color:var(--cream)">Звук и монтаж.</b> Сборка в ffmpeg, музыку генератора убрал, оставил ветер и шумы на переходах. Черновики прошли три круга ИИ-критика.</li>
+        <li><b style="color:var(--cream)">Герои по картам.</b> Ключевые кадры в Seedream и GPT Image по картам персонажей: причёска, очки, косуха, цепь и сумка одинаковые в каждом плане.</li>
+        <li><b style="color:var(--cream)">Длинные дубли.</b> Видео в Seedance 2.5 дублями по 10–15 секунд от первого кадра к последнему. Следующий дубль начинается с последнего кадра предыдущего, поэтому люди и переулок не «прыгают».</li>
+        <li><b style="color:var(--cream)">Переходы.</b> Смена плана только через предмет во весь кадр: волосы, сумку, куртку. Голых склеек нет, ноги не скользят, никто не появляется из ниоткуда.</li>
+        <li><b style="color:var(--cream)">Звук и проверка.</b> Сборка в ffmpeg, музыку генератора убрал, оставил ветер и шумы на переходах. Черновики прошли три круга ИИ-критика.</li>
       </ul>
+      <p class="dim" style="font-size:14px">В плеере сжатая копия 720p, мастер 1080p.</p>
     </div>
   </div>
-  <div class="flag-more">
-    <figure>
-      <video controls preload="none" playsinline poster="assets/dreamina/poster-every-second.jpg"><source src="assets/dreamina/every-second.mp4" type="video/mp4"></video>
-      <figcaption>«Every Second Counts» · 1:00 · погоня под дождём, авария и операция. Раскадровка план в план с образцом, рисовка комикса</figcaption>
-      <div class="strip" style="margin-top:8px">
-        <img src="assets/dreamina/es-08.jpg" alt="Патрульная машина гонится за маслкаром по мокрому шоссе" loading="lazy">
-        <img src="assets/dreamina/es-15.jpg" alt="Погоня в лесу у небоскрёбов" loading="lazy">
-        <img src="assets/dreamina/es-30.jpg" alt="Хирургические инструменты на подносе" loading="lazy">
-        <img src="assets/dreamina/es-41.jpg" alt="Полицейский на больничной койке" loading="lazy">
-      </div>
-    </figure>
-    <figure>
-      <video controls preload="none" playsinline poster="assets/dreamina/poster-last-line.jpg"><source src="assets/dreamina/last-line.mp4" type="video/mp4"></video>
-      <figcaption>«Last Line» · 0:48 · зомби в городе и строй ОМОНа. Тушь и растр, холодная палитра, красный только акцентом</figcaption>
-      <div class="strip" style="margin-top:8px">
-        <img src="assets/dreamina/ll-06.jpg" alt="Вертолёт с прожектором над готическими башнями" loading="lazy">
-        <img src="assets/dreamina/ll-12.jpg" alt="Толпа разных зомби на мокрой улице" loading="lazy">
-        <img src="assets/dreamina/ll-24.jpg" alt="Сержант один перед ордой" loading="lazy">
-        <img src="assets/dreamina/ll-36.jpg" alt="Боевой вертолёт" loading="lazy">
-      </div>
-    </figure>
+</section>
+
+<!-- ============ DREAMINA: EVERY SECOND COUNTS ============ -->
+<section id="every-second">
+  <div class="sec-head">
+    <div class="hud" style="color:var(--amber)">ИИ-короткометражка · Dreamina · 16:9 и 9:16 · 1:00</div>
+    <h2>«Every Second Counts» — погоня, авария и операция</h2>
+    <p><span class="plate">Полицейский 1A17 гонится за машиной по мокрому шоссе, его патрульную переворачивает. Дальше параллельный монтаж: бригада борется за него в операционной, а за стеклом ждёт девушка. Открытый финал: врач выходит и снимает маску.</span></p>
   </div>
-  <p class="dim" style="font-size:14px;margin-top:10px">В плеерах сжатые копии 720p, есть вертикальные версии 9:16 для Reels.</p>
+  <div class="film">
+    <div>
+      <video controls preload="none" playsinline poster="assets/dreamina/poster-every-second.jpg">
+        <source src="assets/dreamina/every-second.mp4" type="video/mp4">
+      </video>
+      <div class="film-strip">
+        <figure><img src="assets/dreamina/es-11.jpg" alt="Полицейский 1A17 за рулём патрульной машины" loading="lazy"><span class="n">0:11 за рулём</span></figure>
+        <figure><img src="assets/dreamina/es-18.jpg" alt="Патрульная машина в воздухе над шоссе" loading="lazy"><span class="n">0:18 переворот</span></figure>
+        <figure><img src="assets/dreamina/es-26.jpg" alt="Девушка в белом халате у окна операционной" loading="lazy"><span class="n">0:26 за стеклом</span></figure>
+        <figure><img src="assets/dreamina/es-53.jpg" alt="Врач выходит из операционной и снимает маску" loading="lazy"><span class="n">0:53 финал</span></figure>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="meta hud" style="color:var(--amber)">31 план · только прямые склейки · рисовка комикса</div>
+      <ul>
+        <li><b style="color:var(--cream)">План в план.</b> Взял готовый ролик-образец и разобрал его на 31 план с таймингом до десятых. Гонщика заменил полицейским, гоночный трек шоссе в лесу, болид патрульной машиной.</li>
+        <li><b style="color:var(--cream)">6 генераций на весь фильм.</b> Шесть бесплатных дублей Dreamina по 5–15 секунд, внутри каждого сразу несколько планов. В монтаже дубли нарезаны и расставлены в порядке образца.</li>
+        <li><b style="color:var(--cream)">Одни и те же люди.</b> Полицейский, девушка, врач и пять медиков узнаются от плана к плану, для этого собран отдельный чек-лист целостности.</li>
+        <li><b style="color:var(--cream)">Звук.</b> Музыка из Suno и реальные записи: двигатели, удар, огонь, монитор пульса, дефибриллятор. Фон меняется на склейках вместе с местом действия. Монтаж и звук собраны кодом на Python.</li>
+      </ul>
+      <p class="dim" style="font-size:14px">В плеере сжатая копия 720p. Есть версия с песней и рилс 9:16.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DREAMINA: LAST LINE ============ -->
+<section id="last-line">
+  <div class="sec-head">
+    <div class="hud" style="color:var(--amber)">ИИ-короткометражка · Dreamina · 16:9 и 9:16 · 0:48</div>
+    <h2>«Last Line» — последний рубеж против орды зомби</h2>
+    <p><span class="plate">Ночной город, толпа бежит, строй ОМОНа держит щиты. Рация приказывает отступать, но сержант 1A17 остаётся один с красным фальшфейером перед ордой. Финал: вертолёт прикрывает его с воздуха.</span></p>
+  </div>
+  <div class="film">
+    <div>
+      <video controls preload="none" playsinline poster="assets/dreamina/poster-last-line.jpg">
+        <source src="assets/dreamina/last-line.mp4" type="video/mp4">
+      </video>
+      <div class="film-strip">
+        <figure><img src="assets/dreamina/ll-12.jpg" alt="Толпа разных зомби на мокрой улице" loading="lazy"><span class="n">0:12 орда</span></figure>
+        <figure><img src="assets/dreamina/ll-17.jpg" alt="Вертолёт с прожектором между готическими башнями" loading="lazy"><span class="n">0:17 отступаем</span></figure>
+        <figure><img src="assets/dreamina/ll-24.jpg" alt="Сержант один перед ордой" loading="lazy"><span class="n">0:24 один</span></figure>
+        <figure><img src="assets/dreamina/ll-36.jpg" alt="Боевой вертолёт" loading="lazy"><span class="n">0:36 вертолёт</span></figure>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="meta hud" style="color:var(--amber)">комикс: тушь и растр · холодная палитра · красный акцентом</div>
+      <ul>
+        <li><b style="color:var(--cream)">Правила кадра.</b> Холодная сине-бирюзовая палитра, красный только акцентом: кровь, фальшфейер, полоса на шлеме. Из живых людей лицо видно только у героя, толпа и строй показаны ногами и силуэтами.</li>
+        <li><b style="color:var(--cream)">Разные зомби.</b> Женщина на одном каблуке, мужчина в костюме, босой старик, ребёнок в пижаме: орда читается как бывшие люди, а не как массовка.</li>
+        <li><b style="color:var(--cream)">Реплики в генерации.</b> «Hold the line!», «All units, fall back!», «Not tonight.» звучат прямо из клипов Seedance. Музыка сама проседает под репликами, на ключевых склейках низкие удары.</li>
+        <li><b style="color:var(--cream)">Монтаж и проверка.</b> Сборка кодом на Python и ffmpeg, плавные наезды на статичных планах. Ролик прошёл три круга ИИ-критика.</li>
+      </ul>
+      <p class="dim" style="font-size:14px">В плеере сжатая копия 720p, есть рилс 9:16.</p>
+    </div>
+  </div>
 </section>
 
 <!-- ============ PROLOG FILM ============ -->
