@@ -12,6 +12,7 @@
   "knowsAbout": ["AI-видео","консистентность персонажа","вертикальные сериалы 9:16","higgsfield.ai","Nano Banana","Kling 3.0","Seedance 2.0","Seedance 2.5","GPT Image 2.5","ElevenLabs","ChatGPT","Claude","DeepSeek","Blender","ffmpeg","HyperFrames","раскадровка","промпт-инжиниринг"],
   "sameAs": ["https://www.youtube.com/@1a17station","https://www.instagram.com/1a17_station","https://www.tiktok.com/@1a17_station","https://www.twitch.tv/1a17_station","https://t.me/positive1a17","https://boosty.to/1a17","https://t.me/addstickers/SnakeOneAdamSevenTeen","https://t.me/addstickers/IskraOneAdamSevenTeen","https://t.me/addstickers/SnakeHalloween1A17","https://t.me/addstickers/IskraHalloween1A17","https://t.me/addstickers/CaptainHalloween1A17"],
   "subjectOf": [
+    {"@type":"VideoObject","name":"EVIKO «Вдова»","duration":"PT12S","description":"Коммерческий проект: рекламный рилс 9:16 для бренда одежды EVIKO, анимация платья, GPT Image + MiniMax H3, монтаж кодом"},
     {"@type":"ComicSeries","name":"Станция мыслей 1A17","description":"Авторский AI-комикс: 2 выпуска по 16 страниц («Пролог», «Не отвечайте»), повторяющиеся герои"},
     {"@type":"TVSeries","name":"Станция мыслей 1A17 — мультсериал","description":"Анимированные эпизоды по комиксу: 4:38 и 5:04, 9:16 и 16:9"},
     {"@type":"Movie","name":"Ты больше не тот","duration":"PT81S","description":"Короткометражка, ~50 клипов Seedance 2.0 в Higgsfield, один герой в 15+ сценах"},
@@ -240,7 +241,7 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
 <!-- ============ COVER ============ -->
 <header class="cover">
   <div class="stack" style="gap:18px">
-    <div class="hud">Борт 1A17 · портфолио AI-креатора · октябрь 2026</div>
+    <div class="hud">Борт 1A17 · портфолио AI-креатора · декабрь 2026</div>
     <h1>1<span>A</span>17</h1>
     <p class="role">Делаю AI-комиксы, нейромультики и вертикальные серии с одними и теми же героями от сцены к сцене.</p>
     <p class="dim">Автор вселенной «Станция мыслей 1A17»: комикс, мультсериал, трейлеры, игра, стикеры. Уверенно работаю в <b style="color:var(--cream)">higgsfield.ai</b>: видео в Kling 3.0 и Seedance 2.0/2.5, кадры и правки в <b style="color:var(--cream)">Nano Banana</b> и GPT Image. Пишу сценарии и промпты с ChatGPT, Claude и DeepSeek, собираю и озвучиваю сам.</p>
@@ -305,6 +306,38 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
       <video controls preload="none" playsinline poster="assets/last-hope/poster-ru.jpg"><source src="assets/last-hope/last-hope-ru-song-720p.mp4" type="video/mp4"></video>
       <figcaption>«Последняя надежда» · русская версия с песней</figcaption>
     </figure>
+  </div>
+</section>
+
+<!-- ============ COMMERCIAL: EVIKO ============ -->
+<section id="eviko">
+  <div class="sec-head">
+    <div class="hud" style="color:var(--amber)">Коммерческий проект · бренд одежды EVIKO · рилс 9:16 · 0:12</div>
+    <h2>EVIKO «Вдова» — платье, которое ткёт само себя</h2>
+    <p><span class="plate">Рекламный ролик для бренда одежды EVIKO. Платье «Вдова» вырастает из нитей снизу вверх, фон меняется в такт музыке, а готовое платье шагает и поворачивается само, без модели.</span></p>
+  </div>
+  <div class="cop" style="margin-top:0">
+    <div>
+      <video controls preload="none" playsinline poster="assets/eviko/poster.jpg">
+        <source src="assets/eviko/eviko-vdova-1080.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="stack">
+      <div class="meta hud" style="color:var(--amber)">1080×1920 · 24 к/с · −14 LUFS · для Instagram Reels</div>
+      <ul>
+        <li><b style="color:var(--cream)">Настоящее изделие.</b> Крой, шнуровка на боках, рукава-клёш и бордовый фатин сверены с фотографиями платья. Образ согласован с заказчиком до генерации видео.</li>
+        <li><b style="color:var(--cream)">Кадры и видео.</b> Ключевые кадры в GPT Image, движение в MiniMax H3 по первому и последнему кадру: в одном клипе платье ткётся, в другом шагает и поворачивается.</li>
+        <li><b style="color:var(--cream)">Монтаж и цвет кодом.</b> Python, OpenCV и ffmpeg: холодные фоны переключаются каждые 0,4 с, цвет ткани при этом не меняется. В финале плавный отъезд к карточке с готической надписью и логотипом бренда.</li>
+        <li><b style="color:var(--cream)">Звук.</b> Музыка и живой шорох ткани со свободной лицензией CC0. Удар трека стоит точно на моменте, когда платье готово.</li>
+      </ul>
+      <div class="cop-covers">
+          <figure><img src="assets/eviko/still-0_6.jpg" alt="Подол платья из чёрного и бордового фатина вырастает из нитей" loading="lazy"><figcaption>0:00 нити</figcaption></figure>
+          <figure><img src="assets/eviko/still-1_5.jpg" alt="Фатиновая юбка ткётся на голубом фоне" loading="lazy"><figcaption>0:01 фатин</figcaption></figure>
+          <figure><img src="assets/eviko/still-3_0.jpg" alt="Чёрный верх и рукава платья с торчащими нитями" loading="lazy"><figcaption>0:03 рукава</figcaption></figure>
+          <figure><img src="assets/eviko/still-7_7.jpg" alt="Платье в профиль, видна шнуровка на боку" loading="lazy"><figcaption>0:07 шнуровка</figcaption></figure>
+          <figure><img src="assets/eviko/still-11_8.jpg" alt="Финальная карточка: надпись «Вдова», платье и логотип EVIKO" loading="lazy"><figcaption>0:11 финал</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -769,6 +802,7 @@ footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:
   "editing": ["ffmpeg", "HyperFrames", "Remotion", "Blender"],
   "series_count": 7,
   "finished_videos": "30+ (9:16 и 16:9)",
+  "commercial_project": "EVIKO «Вдова» — рекламный рилс 9:16 для бренда одежды, 0:12, GPT Image + MiniMax H3 + Python/ffmpeg",
   "new_series": "Что если… ты полицейский в зомби-апокалипсис — 5 частей 9:16, анимация кодом",
   "science_film": "Snake ищет выход из чёрной дыры — 5:54, 16:9, расчёт + WebGL + риг персонажа",
   "ai_film_prolog": "Станция мыслей 1A17 | Пролог — 1:46, без слов, GPT Image + MiniMax H3 + SeedVR2 + Seedance 2.5, музыка Suno, https://www.youtube.com/watch?v=b2mfa1pwEi0",
